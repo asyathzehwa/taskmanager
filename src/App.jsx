@@ -7,7 +7,7 @@ function App(){
   const [input, setInput] = useState("");
 
   const addTask = ()=>{
-    setTasks([...tasks, {itext:input, id:Date.now()}])
+    setTasks([...tasks, {text:input, id:Date.now()}])
   }
 
  const deleteTask = (id)=>{
